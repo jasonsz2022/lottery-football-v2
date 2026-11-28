@@ -1,0 +1,24 @@
+target/
+frontend/node_modules/
+frontend/dist/
+frontend/package-lock.json
+*.log
+config/club-competition-schedules.json
+config/half-time-scores.json
+config/sporttery-market-selections.json
+
+# Exclude private, duplicate, and local diagnostic files
+lottery-football-source/
+config/user-config*.json
+espn-error-body.txt
+espn-error-headers.txt
+*.bak
+docs/images/*qr*.png
+
+temp/
+
+src/main/resources/data/
+reports/
+
+.idea/
+tmp/
