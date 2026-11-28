@@ -50,7 +50,7 @@ class ClubCompetitionScheduleUpdaterTest {
 
         assertNotNull(sources);
         assertEquals(Set.of(
-                        "47", "48", "53", "54", "55", "86", "108", "132", "133", "141", "146",
+                        "47", "48", "53", "54", "55", "86", "87", "108", "132", "133", "141", "146",
                         "150", "186", "207", "209", "247", "8924"),
                 historicalLeagueIds);
         assertTrue(sources.stream().anyMatch(source ->
