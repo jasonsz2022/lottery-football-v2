@@ -94,6 +94,7 @@ public class ClubCompetitionScheduleUpdater {
             "54",
             "55",
             "86",
+            "87",
             "108",
             "132",
             "133",
